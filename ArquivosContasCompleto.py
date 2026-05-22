@@ -21,15 +21,34 @@ while i+2<len(numero):
     for i in range(1,len(numero),2):
 
         if numero[i] == '*':
-            equa = float(numero[i-1]) * float(numero[i+1])
-            soma += equa
+            if soma ==0:
+                equa = float(numero[i-1]) * float(numero[i+1])
+                soma = equa
+            else:
+                equa = soma * float(numero[i+1])
+                soma = equa
         if numero[i] == '/':
-            equa = float(numero[i - 1]) / float(numero[i + 1])
-            soma += equa
+            if soma ==0:
+                equa = float(numero[i-1]) / float(numero[i+1])
+                soma = equa
+            else:
+                equa = soma / float(numero[i+1])
+                soma = equa
+
         if numero[i] == '+':
-            equa = float(numero[i - 1]) + float(numero[i + 1])
-            soma += equa
+            if soma ==0:
+                equa = float(numero[i-1]) + float(numero[i+1])
+                soma = equa
+            else:
+                equa = soma + float(numero[i+1])
+                soma = equa
+
         if numero[i] == '-':
-            equa = float(numero[i - 1]) - float(numero[i + 1])
-            soma += equa
-print(f'{soma-3:.1f}')
+            if soma ==0:
+                equa = float(numero[i-1]) - float(numero[i+1])
+                soma = equa
+            else:
+                equa = soma - float(numero[i+1])
+                soma = equa
+
+print(f'{soma:.1f}')
