@@ -12,3 +12,11 @@ divisao6 = C/B
 divisoes = [divisao6, divisao5, divisao4, divisao3, divisao2, divisao1]
 divisoes.sort()
 print(divisoes)
+#================================================================================================
+lista =[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+mov = int(input("Mover pro lado: "))
+for i in range(mov):
+    removido = lista.pop()
+    lista.insert(0, removido)
+print(lista)
+#================================================================================================
